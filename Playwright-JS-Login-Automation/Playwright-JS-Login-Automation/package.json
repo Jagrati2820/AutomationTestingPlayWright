@@ -1,0 +1,6 @@
+{
+  "name":"playwright-login-demo",
+  "private":true,
+  "devDependencies":{"@playwright/test":"^1.55.0"},
+  "scripts":{"test":"playwright test","report":"playwright show-report"}
+}
